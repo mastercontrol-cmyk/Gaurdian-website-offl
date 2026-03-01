@@ -30,45 +30,52 @@ export function HumanLayer() {
           <div className="absolute -bottom-10 -right-10 w-6 h-[1px] bg-red-500/30" />
           <div className="absolute -bottom-10 -right-10 w-[1px] h-6 bg-red-500/30" />
           
-          <h2 className="text-[10px] font-bold tracking-[0.5em] text-red-500 mb-6 uppercase">Biological Integration</h2>
+          <h2 className="text-[10px] font-bold tracking-[0.5em] text-red-500 mb-6 uppercase">
+            Biological Integration
+          </h2>
+
           <h3 className="text-5xl md:text-8xl font-bold text-white uppercase tracking-tighter leading-none">
-            Empathy <br/><span className="text-transparent bg-clip-text bg-gradient-to-b from-white to-white/10 italic">Uncoded</span>.
+            Empathy <br />
+            <span className="text-transparent bg-clip-text bg-gradient-to-b from-white to-white/10 italic">
+              Uncoded
+            </span>.
           </h3>
         </motion.div>
 
         <motion.p
-           initial={{ opacity: 0 }}
-           whileInView={{ opacity: 1 }}
-           transition={{ delay: 0.3, duration: 1 }}
-           className="text-lg md:text-2xl font-light text-white/40 max-w-2xl mx-auto leading-relaxed border-l border-red-500/20 pl-10 text-left"
+          initial={{ opacity: 0 }}
+          whileInView={{ opacity: 1 }}
+          transition={{ delay: 0.3, duration: 1 }}
+          className="text-lg md:text-2xl font-light text-white/40 max-w-2xl mx-auto leading-relaxed border-l border-red-500/20 pl-10 text-left"
         >
           Guardian bridges the gap between neural detection and human compassion. 
           When the AI escalates, a verified community protocol activates.
         </motion.p>
         
         <div className="grid grid-cols-1 md:grid-cols-3 gap-12 mt-24 text-left">
-            {[
-                { title: "AI Detects", desc: "Real-time anomaly triangulation across the local network.", icon: ScanFace },
-                { title: "Humans Decide", desc: "Contextual judgment calls powered by the protocol.", icon: Fingerprint },
-                { title: "Community Hub", desc: "Physical response layers when proximity is critical.", icon: Activity }
-            ].map((item, i) => (
-                <motion.div 
-                    key={i}
-                    initial={{ opacity: 0, y: 20 }}
-                    whileInView={{ opacity: 1, y: 0 }}
-                    transition={{ delay: 0.5 + (i * 0.15), duration: 0.8 }}
-                    className="group border-t border-white/5 pt-8 hover:border-red-500/30 transition-all duration-700 cursor-default"
-                >
-                    <item.icon className="w-5 h-5 text-red-500/50 mb-6 group-hover:text-red-500 transition-colors duration-500" />
-                    <h4 className="text-[11px] font-bold text-white/80 mb-4 uppercase tracking-[0.3em] group-hover:text-white transition-colors duration-500">{item.title}</h4>
-                    <p className="text-white/30 text-[13px] font-mono leading-relaxed group-hover:text-white/40 transition-colors duration-500">{item.desc}</p>
-                </motion.div>
-            ))}
+          {[
+            { title: "AI Detects", desc: "Real-time anomaly triangulation across the local network.", icon: ScanFace },
+            { title: "Humans Decide", desc: "Contextual judgment calls powered by the protocol.", icon: Fingerprint },
+            { title: "Community Hub", desc: "Physical response layers when proximity is critical.", icon: Activity }
+          ].map((item, i) => (
+            <motion.div 
+              key={i}
+              initial={{ opacity: 0, y: 20 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              transition={{ delay: 0.5 + (i * 0.15), duration: 0.8 }}
+              className="group border-t border-white/5 pt-8 hover:border-red-500/30 transition-all duration-700 cursor-default"
+            >
+              <item.icon className="w-5 h-5 text-red-500/50 mb-6 group-hover:text-red-500 transition-colors duration-500" />
+              <h4 className="text-[11px] font-bold text-white/80 mb-4 uppercase tracking-[0.3em] group-hover:text-white transition-colors duration-500">
+                {item.title}
+              </h4>
+              <p className="text-white/30 text-[13px] font-mono leading-relaxed group-hover:text-white/40 transition-colors duration-500">
+                {item.desc}
+              </p>
+            </motion.div>
+          ))}
         </div>
       </div>
-    </section>
-  );
-}
     </section>
   );
 }
